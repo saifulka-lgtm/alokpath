@@ -1,0 +1,28 @@
+[
+  {
+    "_নির্দেশ": "এই ফাইল আলেম/ইমাম সাহেব পূরণ করবেন। _ দিয়ে শুরু হওয়া লাইন অ্যাপ উপেক্ষা করে।",
+    "_category": "masala | hadith | adhkar | learning — এর যেকোনো একটি লিখুন",
+    "_sources": "কমপক্ষে একটি উৎস বাধ্যতামূলক। লেখক, অনুবাদক, প্রকাশনা ও সংস্করণ লিখুন (জানা থাকলে)",
+    "_licenseNote": "ব্যবহারের অনুমতির সূত্র: কার কাছ থেকে, কবে, কীভাবে (যেমন লিখিত অনুমতি, তারিখ)। reviewed দিতে হলে বাধ্যতামূলক",
+    "_reviewStatus": "notReviewed (ডিফল্ট) অথবা reviewed। reviewed দিলে reviewer ও reviewedOn (YYYY-MM-DD) এবং প্রতিটি উৎসে licenseNote বাধ্যতামূলক। reviewed দেওয়ার আগে মূল বইয়ের সাথে প্রতিটি শব্দ মিলিয়ে দেখুন",
+    "id": "masala-example-1",
+    "category": "masala",
+    "title": "[এখানে শিরোনাম লিখুন]",
+    "body": "[এখানে মাসআলা/হাদিস/যিকিরের পূর্ণ লেখা লিখুন]",
+    "sources": [
+      {
+        "title": "[বইয়ের নাম]",
+        "author": "[লেখক/সংকলক]",
+        "translator": "[অনুবাদক]",
+        "publisher": "[প্রকাশনা]",
+        "edition": "[সংস্করণ/সন]",
+        "reference": "[খণ্ড, পৃষ্ঠা বা নম্বর]",
+        "url": "",
+        "licenseNote": ""
+      }
+    ],
+    "reviewStatus": "notReviewed",
+    "reviewer": "",
+    "reviewedOn": ""
+  }
+]

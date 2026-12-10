@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- মিহরাবের খিলান (বাইরের ও ভেতরের দুই রেখার মাঝের অংশ রঙিন) -->
+    <path
+        android:fillColor="#F2C94C"
+        android:fillType="evenOdd"
+        android:pathData="M37,80 L37,56 Q37,41 54,27 Q71,41 71,56 L71,80 Z M45,80 L45,57 Q45,47 54,39 Q63,47 63,57 L63,80 Z" />
+    <!-- আলোর পথ -->
+    <path
+        android:fillColor="#FFF3C4"
+        android:pathData="M46.5,80 L61.5,80 L55.2,56 L52.8,56 Z" />
+    <!-- তারা -->
+    <path
+        android:fillColor="#FFF3C4"
+        android:pathData="M54,43.5 L55.1,46.9 L58.5,48 L55.1,49.1 L54,52.5 L52.9,49.1 L49.5,48 L52.9,46.9 Z" />
+</vector>
